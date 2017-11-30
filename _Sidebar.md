@@ -6,3 +6,4 @@
 * [User Sign up/Login Cases](https://github.com/ZFenton/movie-deity/wiki/User-Sign-up--Login)
 
 # Resources
+* [About Resources](https://github.com/ZFenton/movie-deity/wiki/About-Resources)
