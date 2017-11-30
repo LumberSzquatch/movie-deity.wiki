@@ -1,5 +1,4 @@
 
-Here you will find the ongoing (and completed use cases) for the project. I thought about how to do this for awhile, do I layout the user interface first and then wire up all the back end piece by piece? Do I start with the database and move up? What ended up feeling more comfortable was more of a weaving technique. I'll come up with use cases and build from front to back and weave back up to the next use case (next webpage with new functionality) and in a sense create each part individually. So all use cases will go here and completed ones will get some sort of visual indication of completion.
 
 ## Use Case One
 	1. User visits page
