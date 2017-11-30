@@ -7,3 +7,6 @@
 
 # Resources
 * [About Resources](https://github.com/ZFenton/movie-deity/wiki/About-Resources)
+* [Spring Sources](https://github.com/ZFenton/movie-deity/wiki/Spring-Links-and-Sources)
+* [Thymeleaf Sources](https://github.com/ZFenton/movie-deity/wiki/Thymeleaf-Links-and-Sources)
+* [Bug Fix and New Feature Resources](https://github.com/ZFenton/movie-deity/wiki/Bug-fix-and-New-Feature-Resources)
