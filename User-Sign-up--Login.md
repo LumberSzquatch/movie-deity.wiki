@@ -1,5 +1,4 @@
 
-
 ## Use Case One
 	1. User visits page
 	2. System displays landing page
