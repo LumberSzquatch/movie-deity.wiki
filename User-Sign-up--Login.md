@@ -1,6 +1,6 @@
 
 ## Use Case One
-Steps 3 - 5 have basically been combined since the register page is on the landing page. Will extract to it's own page at a later time, but like the current set up more at the moment.
+***NTS: Steps 3 - 5 have basically been combined since the register page is on the landing page. Will extract to it's own page at a later time, but like the current set up more at the moment.**
 
 	1. User visits page
 	2. System displays landing page
