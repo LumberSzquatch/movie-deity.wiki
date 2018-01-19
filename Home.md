@@ -1,5 +1,5 @@
 # Welcome
-Welcome to the Movie Deity wiki! This application is a way for me to expand on skills I have learned throughout my time earning my Bachelor's in CS coupled with my time at working on Enterprise web applications, all while teaching myself new technologies for web development. The two technologies I'm really leveraging here for this application is Spring Boot for my MVC framework and Thymeleaf for the templating language.
+Welcome to the Movie Deity wiki! This application is a way for me to expand on skills I have learned throughout my time earning my Bachelor's in CS coupled with my time at working on Enterprise web applications, all while teaching myself new technologies for web development. The two technologies I'm really leveraging here for this application is Spring Boot for my MVC framework and Thymeleaf for the templating language. I will also be pulling in Spring Security for managing users and permissions.
 
 
 # What I'm keeping track of
